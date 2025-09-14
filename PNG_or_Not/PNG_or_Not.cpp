@@ -38,13 +38,16 @@ int main()
         png += buf[i];
     }
 
-    if (png.substr(1,3) == "PNG")
+    if (png.substr(1, 3) == "PNG" && png[0] == -119)
     {
         cout << " IT IS PNG";
     }
     else {
         cout << " Not PNG";
-    }
+    } 
+
+
+    
 
 
     return 0;
